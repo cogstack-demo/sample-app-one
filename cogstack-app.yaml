@@ -1,4 +1,4 @@
 name: sample-app-one
-image: ghcr.io/mooperd/sample-app-one:latest
+image: ghcr.io/cogstack-demo/sample-app-one:latest
 port: 8080
 needsInference: false

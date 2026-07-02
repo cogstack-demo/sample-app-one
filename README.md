@@ -13,9 +13,9 @@ root page renders patients fetched via the wrapper to prove end-to-end connectiv
 
 ## Build & run
 ```sh
-docker build --platform linux/amd64 -t ghcr.io/mooperd/sample-app-one:latest .
-docker push ghcr.io/mooperd/sample-app-one:latest
-docker run -p 8080:8080 ghcr.io/mooperd/sample-app-one:latest   # GET /healthz
+docker build --platform linux/amd64 -t ghcr.io/cogstack-demo/sample-app-one:latest .
+docker push ghcr.io/cogstack-demo/sample-app-one:latest
+docker run -p 8080:8080 ghcr.io/cogstack-demo/sample-app-one:latest   # GET /healthz
 ```
 
 Installed by the operator from `cogstack-app.yaml` (catalog install, or dev-by-URL).
